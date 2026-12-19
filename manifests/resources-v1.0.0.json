@@ -5,7 +5,7 @@
   "repository": "https://github.com/LEMON-TANGERINE/ReelFactory-Resources",
   "resourceGroups": {
     "qwen-playful": {
-      "archive": "reel-factory-qwen-playful-american-1.0.0-win-x64.zip",
+      "archive": "reel-factory-qwen-playful-american-1.0.1-win-x64.zip",
       "delivery": null,
       "requires": "Official Microsoft customer-installed VC++v14 x64 prerequisite; no private Microsoft DLLs conveyed",
       "models": [
@@ -41,9 +41,9 @@
   },
   "assets": [
     {
-      "name": "reel-factory-qwen-playful-american-1.0.0-win-x64.zip",
-      "bytes": 3759716,
-      "sha256": "58a0e8d90735ab0a5c6bfa3a5b4c0673de03766fafbef9615c5b75e5c56e862f"
+      "name": "reel-factory-qwen-playful-american-1.0.1-win-x64.zip",
+      "bytes": 3759644,
+      "sha256": "d2fa30672a10da830fcee6f3f3e1ada6be08a82390f90788047f39421d553116"
     },
     {
       "name": "reel-factory-qwen-sources-1.0.0.zip",
