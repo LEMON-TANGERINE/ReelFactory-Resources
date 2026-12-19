@@ -1,0 +1,1 @@
+Original notices and provenance accompany each runtime/audio pack. The source-notices-and-build archive contains the complete selected dependency notice, source-mapping, patch and build/relink index. All96 matching source archives must accompany that release. Retain all notices when sharing the corresponding components.
