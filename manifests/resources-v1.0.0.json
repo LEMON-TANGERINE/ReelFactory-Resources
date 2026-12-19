@@ -1,0 +1,545 @@
+{
+  "version": "1",
+  "release": "resources-v1.0.0",
+  "status": "Authorized resource release metadata; the application trusts only its bundled reviewed catalog",
+  "repository": "https://github.com/LEMON-TANGERINE/ReelFactory-Resources",
+  "resourceGroups": {
+    "qwen-playful": {
+      "archive": "reel-factory-qwen-playful-american-1.0.0-win-x64.zip",
+      "delivery": null,
+      "requires": "Official Microsoft customer-installed VC++v14 x64 prerequisite; no private Microsoft DLLs conveyed",
+      "models": [
+        {
+          "path": "qwen-playful/models/qwen-talker-1.7b-voicedesign-Q8_0.gguf",
+          "filename": "qwen-talker-1.7b-voicedesign-Q8_0.gguf",
+          "bytes": 2042833824,
+          "sha256": "575610ab1ddcca4dca6bd9a64bcd859d93bbad8764f9cab24e1dbc0c51f62276",
+          "sourceUrl": "https://huggingface.co/Serveurperso/Qwen3-TTS-GGUF/resolve/b7ee2e8c7459c3bea99da23e3d178125a7d1713c/qwen-talker-1.7b-voicedesign-Q8_0.gguf"
+        },
+        {
+          "path": "qwen-playful/models/qwen-tokenizer-12hz-Q8_0.gguf",
+          "filename": "qwen-tokenizer-12hz-Q8_0.gguf",
+          "bytes": 291150624,
+          "sha256": "1883beeed99348fc35e23dd225e9082f93f6f8c109330a33d935baa8acdbfd94",
+          "sourceUrl": "https://huggingface.co/Serveurperso/Qwen3-TTS-GGUF/resolve/b7ee2e8c7459c3bea99da23e3d178125a7d1713c/qwen-tokenizer-12hz-Q8_0.gguf"
+        }
+      ]
+    },
+    "cc0-audio": {
+      "archive": "reel-factory-cc0-audio-1.0.0.zip",
+      "delivery": null,
+      "license": "87 individually recorded CC0 assets; ownership/Content ID not guaranteed"
+    },
+    "kokoro-heart": {
+      "delivery": null,
+      "status": "public runtime withheld pending specific combined GPL source closure"
+    },
+    "piper": {
+      "delivery": null,
+      "status": "optional pack deferred; existing configured installations supported"
+    }
+  },
+  "assets": [
+    {
+      "name": "reel-factory-qwen-playful-american-1.0.0-win-x64.zip",
+      "bytes": 3759716,
+      "sha256": "58a0e8d90735ab0a5c6bfa3a5b4c0673de03766fafbef9615c5b75e5c56e862f"
+    },
+    {
+      "name": "reel-factory-qwen-sources-1.0.0.zip",
+      "bytes": 7128564,
+      "sha256": "eb14d8900c2ba311a94e4f8afac2ef5a08d35d197107cc538644ba93592e079f"
+    },
+    {
+      "name": "reel-factory-cc0-audio-1.0.0.zip",
+      "bytes": 191209392,
+      "sha256": "a2948b6040474672f5891f1225d1fb9f0324cfd4b7aeccc0d5fc7953c7b8c95e"
+    },
+    {
+      "name": "reel-factory-source-notices-and-build-1.0.0.zip",
+      "bytes": 1395328,
+      "sha256": "54c2ec02259d70d6ff844cafbc69b05cf507247605b122dfc70033eb5ede2039"
+    },
+    {
+      "name": "lame-3.100.tar.gz",
+      "bytes": 1524133,
+      "sha256": "ddfe36cab873794038ae2c1210557ad34857a4b6bdc515785d1da9e175b1da1e"
+    },
+    {
+      "name": "x264-b35605a.zip",
+      "bytes": 1227774,
+      "sha256": "df01c20f11d409cee43eb0a3e1a316757dc129067104d013933c8135a1d84f7b"
+    },
+    {
+      "name": "aom-v3.9.1.tar.gz",
+      "bytes": 5589764,
+      "sha256": "c7a18e2711f92aac83bc2dd59715510dcd6f3366e112f7fb2cf8151e3c3dcf1c"
+    },
+    {
+      "name": "dav1d-1.2.1.tar.gz",
+      "bytes": 1477079,
+      "sha256": "2dd85860d213479672b1c708e31593446e8c2b53ff41e2ca25a2eafb718424e2"
+    },
+    {
+      "name": "fdk-aac-free-2.0.0.tar.gz",
+      "bytes": 2181914,
+      "sha256": "5c4a27656463e22861e4e917796d586687abff418d5b5928724a728f10f39cd7"
+    },
+    {
+      "name": "GNU-Make-4.4.1.tar.gz",
+      "bytes": 2348200,
+      "sha256": "dd16fb1d67bfab79a72f5e8390735c49e3e8e70b4945a15ab1f81ddb78658fb3"
+    },
+    {
+      "name": "libvpx-v1.13.0.tar.gz",
+      "bytes": 5515327,
+      "sha256": "cb2a393c9c1fae7aba76b950bb0ad393ba105409fe1a147ccd61b0aaa1501066"
+    },
+    {
+      "name": "mp4-rust-92ba375738cc2f05a4d754e1f968cf2e97d06641.tar.gz",
+      "bytes": 430895,
+      "sha256": "2af762cfe13f21067fc614d022477b6c8bbf58b506c5cf9c6bbc16ce9112e243"
+    },
+    {
+      "name": "opus-1.3.1.tar.gz",
+      "bytes": 1040054,
+      "sha256": "65b58e1e25b2a114157014736a3d9dfeaad8d41be1c8179866f144a2fb44ff9d"
+    },
+    {
+      "name": "windows-0.52.0.crate",
+      "bytes": 11843715,
+      "sha256": "e48a53791691ab099e5e2ad123536d0fff50652600abaf43bbf952894110d0be"
+    },
+    {
+      "name": "windows-core-0.52.0.crate",
+      "bytes": 42154,
+      "sha256": "33ab640c8d7e35bf8ba19b884ba838ceb4fba93a4e8c65a9059d08afcfc683d9"
+    },
+    {
+      "name": "windows-link-0.2.1.crate",
+      "bytes": 6133,
+      "sha256": "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5"
+    },
+    {
+      "name": "windows-sys-0.48.0.crate",
+      "bytes": 2628884,
+      "sha256": "677d2418bec65e3338edb076e806bc1ec15693c5d0104683f2efe857f61056a9"
+    },
+    {
+      "name": "windows-sys-0.52.0.crate",
+      "bytes": 2576877,
+      "sha256": "282be5f36a8ce781fad8c8ae18fa3f9beff57ec1b52cb3de0789201425d9a33d"
+    },
+    {
+      "name": "windows-sys-0.61.2.crate",
+      "bytes": 2517186,
+      "sha256": "ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc"
+    },
+    {
+      "name": "windows-targets-0.48.0.crate",
+      "bytes": 7466,
+      "sha256": "7b1eb6f0cd7c80c79759c929114ef071b87354ce476d9d94271031c0497adfd5"
+    },
+    {
+      "name": "windows-targets-0.52.4.crate",
+      "bytes": 6310,
+      "sha256": "7dd37b7e5ab9018759f893a1952c9420d060016fc19a472b4bb20d1bdd694d1b"
+    },
+    {
+      "name": "windows_x86_64_msvc-0.48.0.crate",
+      "bytes": 671422,
+      "sha256": "1a515f5799fe4961cb532f983ce2b23082366b898e52ffbce459c86f67c8378a"
+    },
+    {
+      "name": "windows_x86_64_msvc-0.52.4.crate",
+      "bytes": 828019,
+      "sha256": "32b752e52a2da0ddfbdbcc6fceadfeede4c939ed16d13e648833a61dfb611ed8"
+    },
+    {
+      "name": "x265-419182243fb2e2dfbe91dfc45a51778cf704f849.tar.gz",
+      "bytes": 1536249,
+      "sha256": "d82fccba4c302b9873ba09d021f9e71bfb85996d90ff4d6a8ba69bcf13dd90b9"
+    },
+    {
+      "name": "zimg-release-2.9.3.tar.gz",
+      "bytes": 266236,
+      "sha256": "a15c0483fbe945ffe695a1a989bc43b3381c8bf33e2d1760464ec21d32cdf30b"
+    },
+    {
+      "name": "zlib-1.4.tar.gz",
+      "bytes": 1569285,
+      "sha256": "f0d590dd90243a12f551ee13359bf6c634249c55b316fa2b7dbecabe7ae9a904"
+    },
+    {
+      "name": "ffmpeg-aac-wasm.zip",
+      "bytes": 24719170,
+      "sha256": "30fbb996f07b1e727a5c38d33d8e6d184b8bf6da5972adb9f549b9af3e0cd2f7"
+    },
+    {
+      "name": "ffmpeg-audio-9.1.zip",
+      "bytes": 24704456,
+      "sha256": "7c9c60ff8639f195f08bce6e1f50ed0613aa9f4d8e4f85e3d7cb43bb1fff8798"
+    },
+    {
+      "name": "ffmpeg-n7.1.zip",
+      "bytes": 21431155,
+      "sha256": "bbeba3fee55a6ff07b081fad2aa576f68474d279c175280e91d96ecba9339a80"
+    },
+    {
+      "name": "remotion-compositor-4.0.547-source.zip",
+      "bytes": 1774045,
+      "sha256": "79e7d41762e752a9f4e94d2e83288d56c3780c4d27daba30f932d1339003e571"
+    },
+    {
+      "name": "adler-1.0.2.crate",
+      "bytes": 12778,
+      "sha256": "f26201604c87b1e01bd3d98f8d5d9a8fcbb815e8cedb41ffccbeb4bf593a35fe"
+    },
+    {
+      "name": "autocfg-1.1.0.crate",
+      "bytes": 13272,
+      "sha256": "d468802bab17cbc0cc575e9b053f41e72aa36bfa6b7f55e3529ffa43161b97fa"
+    },
+    {
+      "name": "bindgen-0.70.1.crate",
+      "bytes": 226363,
+      "sha256": "f49d8fed880d473ea71efb9bf597651e77201bdd4893efe54c9e5d65ae04ce6f"
+    },
+    {
+      "name": "bitflags-1.3.2.crate",
+      "bytes": 23021,
+      "sha256": "bef38d45163c2f1dde094a7dfd33ccf595c92905c8f8f4fdc18d06fb1037718a"
+    },
+    {
+      "name": "bitflags-2.6.0.crate",
+      "bytes": 45357,
+      "sha256": "b048fb63fd8b5923fc5aa7b340d8e156aec7ec02f0c78fa8a6ddc2613f6f71de"
+    },
+    {
+      "name": "byteorder-1.4.3.crate",
+      "bytes": 22512,
+      "sha256": "14c189c53d098945499cdfa7ecc63567cf3886b3332b312a5b4585d8d3a6a610"
+    },
+    {
+      "name": "bytes-1.11.1.crate",
+      "bytes": 78584,
+      "sha256": "1e748733b7cbc798e1434b6ac524f0c1ff2ab456fe201501e6497c8417a4fc33"
+    },
+    {
+      "name": "cc-1.1.24.crate",
+      "bytes": 84152,
+      "sha256": "812acba72f0a070b003d3697490d2b55b837230ae7c6c6497f05cc2ddbb8d938"
+    },
+    {
+      "name": "cexpr-0.6.0.crate",
+      "bytes": 17966,
+      "sha256": "6fac387a98bb7c37292057cffc56d62ecb629900026402633ae9160df93a8766"
+    },
+    {
+      "name": "cfg-if-1.0.0.crate",
+      "bytes": 7934,
+      "sha256": "baf1de4339761588bc0619e3cbc0120ee582ebb74b53b4efbf79117bd2da40fd"
+    },
+    {
+      "name": "clang-sys-1.6.1.crate",
+      "bytes": 41346,
+      "sha256": "c688fc74432808e3eb684cae8830a86be1d66a2bd58e1f248ed0960a590baf6f"
+    },
+    {
+      "name": "core-foundation-sys-0.8.4.crate",
+      "bytes": 17725,
+      "sha256": "e496a50fda8aacccc86d7529e2c1e0892dbd0f898a6b5645b5561b89c3210efa"
+    },
+    {
+      "name": "crc32fast-1.3.2.crate",
+      "bytes": 38661,
+      "sha256": "b540bd8bc810d3885c6ea91e2018302f68baba2129ab3e88f32389ee9370880d"
+    },
+    {
+      "name": "crossbeam-deque-0.8.3.crate",
+      "bytes": 21746,
+      "sha256": "ce6fd6f855243022dcecf8702fef0c297d4338e226845fe067f6341ad9fa0cef"
+    },
+    {
+      "name": "crossbeam-epoch-0.9.14.crate",
+      "bytes": 48524,
+      "sha256": "46bd5f3f85273295a9d14aedfb86f6aadbff6d8f5295c4a9edb08e819dcf5695"
+    },
+    {
+      "name": "crossbeam-utils-0.8.15.crate",
+      "bytes": 42326,
+      "sha256": "3c063cd8cc95f5c377ed0d4b49a4b21f632396ff690e8470c29b3359b346984b"
+    },
+    {
+      "name": "either-1.8.1.crate",
+      "bytes": 16027,
+      "sha256": "7fcaabb2fef8c910e7f4c7ce9f67a1283a1715879a7c230ca9d6d1ae31f16d91"
+    },
+    {
+      "name": "errno-0.3.14.crate",
+      "bytes": 12002,
+      "sha256": "39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb"
+    },
+    {
+      "name": "fdeflate-0.3.4.crate",
+      "bytes": 25001,
+      "sha256": "4f9bfee30e4dedf0ab8b422f03af778d9612b63f502710fc500a334ebe2de645"
+    },
+    {
+      "name": "filetime-0.2.21.crate",
+      "bytes": 15026,
+      "sha256": "5cbc844cecaee9d4443931972e1289c8ff485cb4cc2767cb03ca139ed6885153"
+    },
+    {
+      "name": "flate2-1.0.25.crate",
+      "bytes": 70210,
+      "sha256": "a8a2db397cb1c8772f31494cb8917e48cd1e64f0fa7efac59fbd741a0a8ce841"
+    },
+    {
+      "name": "glob-0.3.1.crate",
+      "bytes": 18880,
+      "sha256": "d2fabcfbdc87f4758337ca535fb41a6d701b65693ce38287d856d1674551ec9b"
+    },
+    {
+      "name": "hermit-abi-0.3.9.crate",
+      "bytes": 16165,
+      "sha256": "d231dfb89cfffdbc30e7fc41579ed6066ad03abda9e567ccafae602b97ec5024"
+    },
+    {
+      "name": "itertools-0.13.0.crate",
+      "bytes": 146261,
+      "sha256": "413ee7dfc52ee1a4949ceeb7dbc8a33f2d6c088194d9f922fb8318faf1f01186"
+    },
+    {
+      "name": "itoa-1.0.6.crate",
+      "bytes": 10410,
+      "sha256": "453ad9f582a441959e5f0d088b02ce04cfe8d51a8eaf077f12ac6d3e94164ca6"
+    },
+    {
+      "name": "lazy_static-1.4.0.crate",
+      "bytes": 10443,
+      "sha256": "e2abad23fbc42b3700f2f279844dc832adb2b2eb069b2df918f455c4e18cc646"
+    },
+    {
+      "name": "libc-0.2.153.crate",
+      "bytes": 740614,
+      "sha256": "9c198f91728a82281a64e1f4f9eeb25d82cb32a5de251c6bd1b5154d63a8e7bd"
+    },
+    {
+      "name": "libloading-0.7.4.crate",
+      "bytes": 27580,
+      "sha256": "b67380fd3b2fbe7527a606e18729d21c6f3951633d0500574c4dc22d2d638b9f"
+    },
+    {
+      "name": "linux-raw-sys-0.4.15.crate",
+      "bytes": 2150898,
+      "sha256": "d26c52dbd32dccf2d10cac7725f8eae5296885fb5703b261f7d0a0739ec807ab"
+    },
+    {
+      "name": "memchr-2.5.0.crate",
+      "bytes": 65812,
+      "sha256": "2dffe52ecf27772e601905b7522cb4ef790d2cc203488bbd0e2fe85fcb74566d"
+    },
+    {
+      "name": "memoffset-0.8.0.crate",
+      "bytes": 8912,
+      "sha256": "d61c719bcfbcf5d62b3a09efa6088de8c54bc0bfcd3ea7ae39fcc186108b8de1"
+    },
+    {
+      "name": "minimal-lexical-0.2.1.crate",
+      "bytes": 94841,
+      "sha256": "68354c5c6bd36d73ff3feceb05efa59b6acb7626617f4962be322a825e61f79a"
+    },
+    {
+      "name": "miniz_oxide-0.6.2.crate",
+      "bytes": 54536,
+      "sha256": "b275950c28b37e794e8c55d88aeb5e139d0ce23fdbbeda68f8d7174abdf9e8fa"
+    },
+    {
+      "name": "miniz_oxide-0.7.3.crate",
+      "bytes": 55774,
+      "sha256": "87dfd01fe195c66b572b37921ad8803d010623c0aca821bea2302239d155cdae"
+    },
+    {
+      "name": "nom-7.1.3.crate",
+      "bytes": 117570,
+      "sha256": "d273983c5a657a70a3e8f2a01329822f3b8c8172b73826411a55751e404a0a4a"
+    },
+    {
+      "name": "ntapi-0.4.1.crate",
+      "bytes": 126552,
+      "sha256": "e8a3895c6391c39d7fe7ebc444a87eb2991b2a0bc718fdabd071eec617fc68e4"
+    },
+    {
+      "name": "num-bigint-0.4.3.crate",
+      "bytes": 97799,
+      "sha256": "f93ab6289c7b344a8a9f60f88d80aa20032336fe78da341afc91c8a2341fc75f"
+    },
+    {
+      "name": "num-integer-0.1.45.crate",
+      "bytes": 22529,
+      "sha256": "225d3389fb3509a24c93f5c29eb6bde2586b98d9f016636dff58d7c6f7569cd9"
+    },
+    {
+      "name": "num-rational-0.4.1.crate",
+      "bytes": 27889,
+      "sha256": "0638a1c9d0a3c0914158145bc76cff373a75a627e6ecbfb71cbe6f453a5a19b0"
+    },
+    {
+      "name": "num-traits-0.2.15.crate",
+      "bytes": 49262,
+      "sha256": "578ede34cf02f8924ab9447f50c28075b4d3e5b269972345e7e0372b38c6cdcd"
+    },
+    {
+      "name": "num_cpus-1.16.0.crate",
+      "bytes": 15713,
+      "sha256": "4161fcb6d602d4d2081af7c3a45852d875a03dd337a6bfdd6e06407b61342a43"
+    },
+    {
+      "name": "once_cell-1.18.0.crate",
+      "bytes": 32969,
+      "sha256": "dd8b5dd2ae5ed71462c540258bedcb51965123ad7e7ccf4b9a8cafaa4a63576d"
+    },
+    {
+      "name": "pkg-config-0.3.26.crate",
+      "bytes": 18662,
+      "sha256": "6ac9a59f73473f1b8d852421e59e64809f025994837ef743615c6d0c5b305160"
+    },
+    {
+      "name": "png-0.17.13.crate",
+      "bytes": 103176,
+      "sha256": "06e4b0d3d1312775e782c86c91a111aa1f910cbb65e1337f9975b5f9a554b5e1"
+    },
+    {
+      "name": "proc-macro2-1.0.56.crate",
+      "bytes": 44454,
+      "sha256": "2b63bdb0cd06f1f4dedf69b254734f9b45af66e4a031e42a7480257d9898b435"
+    },
+    {
+      "name": "quote-1.0.26.crate",
+      "bytes": 28397,
+      "sha256": "4424af4bf778aae2051a77b60283332f386554255d722233d09fbfc7e30da2fc"
+    },
+    {
+      "name": "rayon-1.9.0.crate",
+      "bytes": 177770,
+      "sha256": "e4963ed1bc86e4f3ee217022bd855b297cef07fb9eac5dfa1f788b220b49b3bd"
+    },
+    {
+      "name": "rayon-core-1.12.1.crate",
+      "bytes": 70701,
+      "sha256": "1465873a3dfdaa8ae7cb14b4383657caab0b3e8a0aa9ae8e04b044854c8dfce2"
+    },
+    {
+      "name": "redox_syscall-0.2.16.crate",
+      "bytes": 24012,
+      "sha256": "fb5a58c1855b4b6819d59012155603f0b22ad30cad752600aadfcb695265519a"
+    },
+    {
+      "name": "regex-1.7.3.crate",
+      "bytes": 239886,
+      "sha256": "8b1f693b24f6ac912f4893ef08244d70b6067480d2f1a46e950c9691e6749d1d"
+    },
+    {
+      "name": "regex-syntax-0.6.29.crate",
+      "bytes": 299752,
+      "sha256": "f162c6dd7b008981e4d40210aca20b4bd0f9b60ca9271061b07f78537722f2e1"
+    },
+    {
+      "name": "rustc-hash-1.1.0.crate",
+      "bytes": 9331,
+      "sha256": "08d43f7aa6b08d49f382cde6a7982047c3426db949b1424bc4b7ec9ae12c6ce2"
+    },
+    {
+      "name": "rustix-0.38.34.crate",
+      "bytes": 365160,
+      "sha256": "70dc5ec042f7a43c4a73241207cecc9873a06d45debb38b329f8541d85c2730f"
+    },
+    {
+      "name": "ryu-1.0.13.crate",
+      "bytes": 46823,
+      "sha256": "f91339c0467de62360649f8d3e185ca8de4224ff281f66000de5eb2a77a79041"
+    },
+    {
+      "name": "scopeguard-1.1.0.crate",
+      "bytes": 11470,
+      "sha256": "d29ab0c6d3fc0ee92fe66e2d99f700eab17a8d57d1c1d3b748380fb20baa78cd"
+    },
+    {
+      "name": "serde-1.0.159.crate",
+      "bytes": 77014,
+      "sha256": "3c04e8343c3daeec41f58990b9d77068df31209f2af111e059e9fe9646693065"
+    },
+    {
+      "name": "serde_derive-1.0.159.crate",
+      "bytes": 55039,
+      "sha256": "4c614d17805b093df4b147b51339e7e44bf05ef59fba1e45d83500bcfb4d8585"
+    },
+    {
+      "name": "serde_json-1.0.95.crate",
+      "bytes": 144618,
+      "sha256": "d721eca97ac802aa7777b701877c8004d950fc142651367300d21c1cc0194744"
+    },
+    {
+      "name": "shlex-1.3.0.crate",
+      "bytes": 18713,
+      "sha256": "0fda2ff0d084019ba4d7c6f371c95d8fd75ce3524c3cb8fb653a3023f6323e64"
+    },
+    {
+      "name": "simd-adler32-0.3.7.crate",
+      "bytes": 12086,
+      "sha256": "d66dc143e6b11c1eddc06d5c423cfc97062865baf299914ab64caa38182078fe"
+    },
+    {
+      "name": "syn-2.0.13.crate",
+      "bytes": 240619,
+      "sha256": "4c9da457c5285ac1f936ebd076af6dac17a61cfe7826f2076b4d015cf47bc8ec"
+    },
+    {
+      "name": "sysinfo-0.30.7.crate",
+      "bytes": 171551,
+      "sha256": "0c385888ef380a852a16209afc8cfad22795dd8873d69c9a14d2e2088f118d18"
+    },
+    {
+      "name": "tar-0.4.46.crate",
+      "bytes": 70809,
+      "sha256": "3f6221d9a6003c78398e3b239969f352578258df48c8eb051caadae0015bc840"
+    },
+    {
+      "name": "thiserror-1.0.40.crate",
+      "bytes": 18709,
+      "sha256": "978c9a314bd8dc99be594bc3c175faaa9794be04a5a5e153caba6915336cebac"
+    },
+    {
+      "name": "thiserror-impl-1.0.40.crate",
+      "bytes": 15138,
+      "sha256": "f9456a42c5b0d803c8cd86e73dd7cc9edd429499f37a3550d286d5e86720569f"
+    },
+    {
+      "name": "unicode-ident-1.0.8.crate",
+      "bytes": 41962,
+      "sha256": "e5464a87b239f13a63a501f2701565754bae92d243d4bb7eb12f6d57d2269bf4"
+    },
+    {
+      "name": "vcpkg-0.2.15.crate",
+      "bytes": 228735,
+      "sha256": "accd4ea62f7bb7a82fe23066fb0957d48ef677f6eeb8215f372f52e48bb32426"
+    },
+    {
+      "name": "winapi-0.3.9.crate",
+      "bytes": 1200382,
+      "sha256": "5c839a674fcd7a98952e593242ea400abe93992746761e38641405d28b00f419"
+    },
+    {
+      "name": "winapi-i686-pc-windows-gnu-0.4.0.crate",
+      "bytes": 2918815,
+      "sha256": "ac3b87c63620426dd9b991e5ce0329eff545bccbbb34f3be09ff6fb6ab51b7b6"
+    },
+    {
+      "name": "winapi-x86_64-pc-windows-gnu-0.4.0.crate",
+      "bytes": 2947998,
+      "sha256": "712e227841d057c1ee1cd2fb22fa7e5a5461ae8e48fa2ca79ec42cfc1931183f"
+    }
+  ],
+  "runtimeTrust": "Application uses its bundled reviewed/pinned catalog only. Activate real URLs and exact redirect-host allowlists after owner-authorized publication; preserve legacy installations."
+}
